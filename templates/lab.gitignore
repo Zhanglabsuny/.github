@@ -1,0 +1,49 @@
+# Zhang Lab .gitignore template
+# Copy this file into a new repo as ".gitignore".
+# Rule: code goes in git. Raw data, databases and secrets never do.
+
+# ---- Mass spec raw and converted data ----
+*.raw
+*.RAW
+*.mzML
+*.mzml
+*.mzXML
+*.mzxml
+*.mgf
+*.wiff
+*.wiff.scan
+*.d/
+
+# ---- Local databases ----
+*.sqlite
+*.sqlite3
+*.db
+
+# ---- Secrets and credentials ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- Big data folders (keep data on lab storage, not GitHub) ----
+data/raw/
+data/large/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---- R ----
+.Rhistory
+.RData
+.Rproj.user/
+
+# ---- OS and editor junk ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
